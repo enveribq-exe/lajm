@@ -1,8 +1,0 @@
-{
-  "name": "joq-article-template",
-  "compatibility_date": "2026-12-07",
-  "assets": {
-    "directory": "./public",
-    "html_handling": "none"
-  }
-}
