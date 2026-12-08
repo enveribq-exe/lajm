@@ -1,6 +1,6 @@
 # JOQ article template for Cloudflare Workers
 
-The sample is `public/artikull/1406340.html`. It is served at `/artikull/1406340.html`, and the root URL redirects there.
+The sample is `public/artikull/1406340.html`. Cloudflare serves uploaded articles directly at their `/artikull/<ID>.html` URLs. Requests without a matching file, including the homepage, redirect to the same path and query string on `https://joq-albania.com`.
 
 ## Add articles
 
@@ -13,5 +13,3 @@ Run `npx wrangler deploy` after adding or editing files. The new file is then av
 1. Extract the ZIP and open a terminal in the folder containing `wrangler.jsonc`.
 2. Run `npx wrangler login` to connect your Cloudflare account.
 3. Run `npx wrangler deploy`. Wrangler prints your Worker URL.
-
-To change which article opens at the root URL, edit `public/_redirects`.
